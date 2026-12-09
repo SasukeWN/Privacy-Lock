@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="airlockBg" x1="6" y1="4" x2="58" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#1E293B" />
+      <stop offset="100%" stop-color="#0F172A" />
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="url(#airlockBg)" stroke="#334155" stroke-width="1.5" />
+  <path
+    d="M32 14L17 20V31.4C17 41.2 23.4 49.6 32 52C40.6 49.6 47 41.2 47 31.4V20L32 14Z"
+    stroke="#F8FAFC"
+    stroke-width="2.75"
+    stroke-linecap="round"
+    stroke-linejoin="round"
+  />
+  <rect
+    x="25.5"
+    y="30"
+    width="13"
+    height="10"
+    rx="2.2"
+    fill="#F8FAFC"
+  />
+  <path
+    d="M28 30V27.2C28 24.9909 29.7909 23.2 32 23.2C34.2091 23.2 36 24.9909 36 27.2V30"
+    stroke="#F8FAFC"
+    stroke-width="2.5"
+    stroke-linecap="round"
+  />
+  <circle cx="32" cy="35" r="1.4" fill="#0F172A" />
+  <circle cx="51" cy="51" r="7" fill="#10B981" stroke="#0F172A" stroke-width="2.5" />
+</svg>
